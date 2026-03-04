@@ -1,0 +1,13 @@
+Collecting pip==23.3.2
+  Downloading pip-23.3.2-py3-none-any.whl.metadata (3.5 kB)
+Downloading pip-23.3.2-py3-none-any.whl (2.1 MB)
+   ---------------------------------------- 2.1/2.1 MB 2.4 MB/s eta 0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 24.0
+    Uninstalling pip-24.0:
+      Successfully uninstalled pip-24.0
+Successfully installed pip-23.3.2
+
+[notice] A new release of pip is available: 23.3.2 -> 26.0.1
+[notice] To update, run: python.exe -m pip install --upgrade pip

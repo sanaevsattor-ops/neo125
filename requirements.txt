@@ -1,0 +1,85 @@
+# ============================================================================
+# PRENATAL SKRINING TIZIMI UCHUN KERAKLI KUTUBXONALAR
+# 13+ MODUL BILAN TO'LIQ VERSIYA - ОПТИМАЛЛАШТИРИЛГАН
+# ============================================================================
+
+# ============================================================================
+# ASOSIY FRAMEWORKLAR (МУҲИМ)
+# ============================================================================
+streamlit==1.28.0              # Asosiy web interfeys
+streamlit-option-menu==0.3.6   # Menyu uchun
+SQLAlchemy==2.0.23              # ORM (ma'lumotlar bazasi)
+
+# ============================================================================
+# MA'LUMOTLARNI QAYTA ISHLASH (МУҲИМ)
+# ============================================================================
+pandas==2.0.3                    # DataFrame
+numpy==1.24.3                    # Matematik hisoblar
+scipy==1.11.4                    # Ilmiy hisoblar
+
+# ============================================================================
+# VIZUALIZATSIYA (МУҲИМ)
+# ============================================================================
+plotly==5.17.0                   # Grafik va diagrammalar
+
+# ============================================================================
+# EKSPORT/IMPORT (МУҲИМ)
+# ============================================================================
+openpyxl==3.1.2                  # Excel fayllari bilan ishlash
+reportlab==4.0.8                 # PDF yaratish
+
+# ============================================================================
+# TELEGRAM BOT (ИХТИЁРИЙ)
+# ============================================================================
+pyTelegramBotAPI==4.16.1         # Telegram bot uchun
+
+# ============================================================================
+# KONFIGURATSIYA VA UTILITLAR (МУҲИМ)
+# ============================================================================
+python-dotenv==1.0.0             # .env faylidan o'qish
+typing-extensions==4.8.0         # Type hinting uchun
+packaging==23.2                  # Versiyalarni solishtirish
+python-dateutil==2.8.2           # Sanalar bilan ishlash
+pytz==2023.3                     # Vaqt zonalari
+
+# ============================================================================
+# XAVFSIZLIK (МУҲИМ)
+# ============================================================================
+bcrypt==4.0.1                    # Parollarni himoyalash
+
+# ============================================================================
+# ИХТИЁРИЙ КУТУБХОНАЛАР (Керак бўлса, комментни олинг)
+# ============================================================================
+
+# Машинное обучение (numpy 2.x билан ишламайди)
+# scikit-learn==1.3.0
+# statsmodels==0.14.0
+
+# QR код ва расмлар
+# qrcode[pil]==7.4.2
+# Pillow==10.0.0
+
+# Қўшимча Excel функционали
+# xlsxwriter==3.1.2
+
+# Тестлар
+# pytest==7.4.2
+# pytest-cov==4.1.0
+
+# Шифрлаш (керак бўлса)
+# cryptography==41.0.3
+
+# ============================================================================
+# MUHIM ESLATMA!
+# ============================================================================
+# packaging==23.2 bo'lishi SHART! streamlit packaging<24 versiyasini talab qiladi.
+# Agar packaging 26.0 o'rnatilsa, xatolik yuz beradi.
+#
+# O'RNATISH:
+# pip install -r requirements.txt
+#
+# MUHIM КУТУБХОНАЛАР:
+# - streamlit, pandas, SQLAlchemy - asosiy
+# - plotly, openpyxl - grafik va excel
+# - numpy, scipy - xavf hisoblash учун
+# - packaging==23.2 - streamlit билан мослик учун
